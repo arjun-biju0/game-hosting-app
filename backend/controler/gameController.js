@@ -6,7 +6,7 @@ const UserProfile = require('../models/userProfileModel')
 const Subscription = require('../models/subscriptionModel')
 
 webPush.setVapidDetails(
-    'mailto:devadath.k001@gmail.com',
+    'mailto:bijuarjun45@gmail.com',
     process.env.PUBLIC_KEY,
     process.env.PRIVATE_KEY,
 );

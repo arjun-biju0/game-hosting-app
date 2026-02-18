@@ -2,14 +2,15 @@ const express = require("express");
 const cors = require('cors');
 const { errorHandler } = require("./middleware/errorMiddleware");
 const connectDB = require("./config/db");
-const dotenv = require("dotenv").config();
-
+// const dotenv = require("dotenv").config();
+require("dotenv").config();
 connectDB();
 
 const app = express();
 app.use(cors());
 
 const PORT = process.env.PORT || 5000;
+// console.log("VAPID:", process.env.PUBLIC_KEY);
 
 app.use(express.json())
 app.use(express.urlencoded({extended: false}))
